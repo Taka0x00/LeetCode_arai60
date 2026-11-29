@@ -1,3 +1,6 @@
+問題 : https://leetcode.com/problems/move-zeroes/description/
+
+
 以下は問題設定を勘違いして解いたものになります
 
 
